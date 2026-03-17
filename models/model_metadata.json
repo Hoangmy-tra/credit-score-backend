@@ -1,0 +1,36 @@
+{
+  "model_type": "XGBoost",
+  "input_features": [
+    "income",
+    "age",
+    "employment_years",
+    "loan_amount",
+    "loan_term",
+    "credit_history_length",
+    "num_credit_lines",
+    "num_delinquencies",
+    "debt_to_income_ratio",
+    "savings_balance"
+  ],
+  "n_features": 10,
+  "target": "approved",
+  "test_accuracy": 0.655,
+  "test_precision": 0.6282051282051282,
+  "test_recall": 0.550561797752809,
+  "test_f1_score": 0.5868263473053892,
+  "test_roc_auc": 0.6630225731349327,
+  "train_samples": 800,
+  "test_samples": 200,
+  "feature_importance": {
+    "income": 0.1467578262090683,
+    "age": 0.09084030240774155,
+    "employment_years": 0.09279260784387589,
+    "loan_amount": 0.09338235855102539,
+    "loan_term": 0.09429873526096344,
+    "credit_history_length": 0.09011568129062653,
+    "num_credit_lines": 0.07809694111347198,
+    "num_delinquencies": 0.0822160467505455,
+    "debt_to_income_ratio": 0.1385490447282791,
+    "savings_balance": 0.09295045584440231
+  }
+}
